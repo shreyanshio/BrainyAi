@@ -5,7 +5,7 @@
 
   <h2>Think Deeper. Learn Faster. Study Smarter.</h2>
   <p>An enterprise-grade, multi-model AI study companion and academic intelligence engine — built for deep problem solving, multimodal vision reasoning, interactive document studio, and real-time cross-platform synchronization.</p>
-
+ 
   <p>
     <a href="https://brainyai.cenai.workers.dev/"><img src="https://img.shields.io/badge/LAUNCH_WEB_APP-0D8B67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Web App" /></a>
     <a href="https://t.me/AiChatExpert_Bot"><img src="https://img.shields.io/badge/TELEGRAM_BOT-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Try on Telegram" /></a>
