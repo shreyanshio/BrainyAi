@@ -2,7 +2,7 @@
 
 import React, { useState, useMemo } from 'react'
 import {
-  Plus,
+  Plus, 
   Search,
   MessageSquare,
   Trash2,
